@@ -1,0 +1,17 @@
+# Raw dataset: not stored in this repository.
+# Download it from the UCI Machine Learning Repository (see README.md).
+online_retail_II.csv
+online_retail_II.xlsx
+
+# Files generated when the notebook runs
+data/
+figures/
+
+# Jupyter, Python and system files
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Temporary Word files
+~$*
